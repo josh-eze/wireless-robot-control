@@ -38,8 +38,6 @@ flowchart TB
 
 This is a logical wiring diagram reconstructed from the report, not an original CAD schematic. Verify actual board pin labels and electrical ratings before energizing hardware.
 
-![Actual prototype during development](../images/robot-prototype.jpg)
-
 ## Design rationale
 
 Motor current and electrical noise can cause supply voltage dips. Separating the motor and controller supplies helps limit their effect on the microcontroller; the common ground establishes a shared logic reference. Testing observed no unexpected controller resets with this arrangement.
