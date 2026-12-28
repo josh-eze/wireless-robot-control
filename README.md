@@ -6,12 +6,6 @@ A battery-powered differential-drive robot controlled over Wi-Fi using a Raspber
 
 **Josh Ezerioha** · Bates College · Summer 2025 research
 
-<p align="center">
-  <img src="images/robot-prototype.jpg" width="340" alt="Actual robot prototype with Pico W, motor driver breadboard and battery pack">
-</p>
-
-<p align="center"><em>Original robot prototype during development.</em></p>
-
 ## What I built
 
 I extended the existing LilyBot platform from a wired prototype to a fully untethered robot. The project focused on coordinating motor control, network communication and independent battery power while keeping the system straightforward to test and debug.
